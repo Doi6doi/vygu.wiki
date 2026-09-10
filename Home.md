@@ -11,7 +11,7 @@ Once you have the source, you only need to require the autoload.php of vygu. It 
 
 Examples are a fast way to learn. Here are some for vygu:
 
- * [hw.php](https://github.com/Doi6doi/vygu/blob/main/examples/hw.php): Hello world GUI program (only 6 code lines)
+ * [hw.php](https://github.com/Doi6doi/vygu/blob/main/examples/hw.php): Hello world GUI program (in only 6 code lines)
  * [calc.php](https://github.com/Doi6doi/vygu/blob/main/examples/calc.php): A simple calculator with label, buttons and key events
 
 ## Reference
