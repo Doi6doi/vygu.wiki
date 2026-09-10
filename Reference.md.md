@@ -4,11 +4,11 @@
 
 ### Fundamental classes
 
- * [Vygu]: The basic class to start and run a vygu application.
- * [View]: Base class for all views (widgets).
- * [Group]: Base class for all views that can contain other views.
- * [Action]: An action which can be added to a menu. Also contains action event names.
- * [Layout]: Functions for laying out groups. Also contains coordinate names.
+ * [Vygu](Vygu): The basic class to start and run a vygu application.
+ * [View](View): Base class for all views (widgets).
+ * [Group](Group): Base class for all views that can contain other views.
+ * [Action](Action): An action which can be added to a menu. Also contains action event names.
+ * [Layout](Layout): Functions for laying out groups. Also contains coordinate names.
 
 ### View classes
 
