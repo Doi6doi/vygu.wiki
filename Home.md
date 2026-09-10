@@ -20,9 +20,9 @@ You can browse detailed class specifications in the [Reference](Reference.md)
 
 ## Supported platforms
 
-Linux - GTK4
-Windows - WinApi
-MacOS - planned
+ * Linux - GTK4
+ * Windows - WinApi
+ * MacOS - planned
 
 
 
