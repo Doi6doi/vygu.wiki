@@ -14,9 +14,9 @@ function ins( $args=[] )
 
 Get singleton value
 
- - `$args` (`ENGINE`: `Gtk4::GTK4` | `WinApi`::WINAPI )
+ - `$args` (`ENGINE`: [Gtk4](Gtk4)`::GTK4` | [WinApi](WinApi)::`WINAPI )
 
-The singleton
+ - `return` The singleton
 
 ```
 function run()
@@ -32,4 +32,4 @@ Do a single step on the event loop
 
  - `$wait` Wait for at least one event to happen (bool)
 
-Has there been any events (bool)
+ - `return` Has there been any events (bool)

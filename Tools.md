@@ -52,7 +52,7 @@ Some bits of an integer
 
  - `$n` Number of returned bits
 
-The queried bits as integer
+ - `return` The queried bits as integer
 
 ```
 function withBits($x,$at,$n,$v)
@@ -68,7 +68,7 @@ An integer with some bits changed
 
  - `$v` Changed bit values
 
-A new integer with bits changed
+ - `return` A new integer with bits changed
 
 ```
 function div($a,$b)

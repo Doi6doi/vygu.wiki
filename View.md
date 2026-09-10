@@ -52,7 +52,7 @@ Sets an event handler
 
  - `$x` Callback (callable)
 
-`$this`
+ - `return` `$this`
 
 ```
 function handle($e,array $args=[])
@@ -64,7 +64,7 @@ Simulate an event
 
  - `$args` Event arguments
 
-Return value of handler or null
+ - `return` Return value of handler or null
 
 ```
 function parent( $x = Tools::GET )
@@ -100,7 +100,7 @@ Gets or sets a coordinate
 
  - `$x` The new value, or `Tools::GET` for query
 
-The current value if queried
+ - `return` The current value if queried
 
 ```
 function coords( array $cs, $xs=Tools::GET)
@@ -112,7 +112,7 @@ Gets or sets more coordinates
 
  - `$xs` The values, or `Tools::GET` for query
 
-An array containing the values
+ - `return` An array containing the values
 
 ```
 function prop($p,$x = Tools::GET )
@@ -124,7 +124,7 @@ Gets or sets a property
 
  - `$x` The new value, or `Tools::GET` for query
 
-The current value if queried
+ - `return` The current value if queried
 
 ```
 function isProp($p)
