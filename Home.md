@@ -5,7 +5,12 @@ It uses FFI to connect to a backend (e.g WinApi or GTK).
 
 ## Installation
 
-Once you have the source, you only need to require the autoload.php of vygu. It will autoload all needed vygu classes from the \vygu namespace. You need at least PHP 7.4, and on some PHP installations you might need to explicitly enable FFI in php.ini.
+You can either 
+   * Download a [release](https://github.com/Doi6doi/vygu/releases) archive, 
+   * Clone with git: `git clone https://github.com/Doi6doi/vygu.git`
+   * Use composer: `composer require doi6doi/vygu`
+
+Once you have the source, you only need to require the autoload.php of vygu. It will autoload all needed vygu classes from the \vygu namespace. You will need at least PHP 7.4, and on some PHP installations you might need to explicitly enable FFI in php.ini.
 
 ## Examples
 
