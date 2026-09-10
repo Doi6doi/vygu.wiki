@@ -4,30 +4,20 @@ class Window extends Group
 
 vygu Top level window [Group](Group)
 
-`WINDOW`
-
-Kind constant
+`WINDOW`: Kind constant
 
 *Properties*
 
-`TITLE`
+`TITLE`: Title of teh window (string)
 
-Title of teh window (string)
+`MENU`: Top menu ([Menu](Menu))
 
-`MENU`
-
-Top menu ([Menu](Menu))
-
-`MAIN`
-
-It is a main window (bool), shows up automatically
+`MAIN`: It is a main window (bool), shows up automatically
 and exits application if closed
 
 *Handlers*
 
-`CLOSING`
-
-Called when window is about to close
+`CLOSING`: Called when window is about to close
 Return true if closing is allowed
 
 ```

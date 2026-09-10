@@ -4,9 +4,7 @@ class Label extends View
 
 A simple static Label [View](View)
 
-`LABEL`
-
-Kind name
+`LABEL`: Kind name
 
 ```
 function text($x=Tools::GET)

@@ -4,10 +4,6 @@ class Cursor
 
 Cursor constants
 
-`DEFAULT`
+`DEFAULT`: default pointer cursor
 
-default pointer cursor
-
-`WAIT`
-
-wait cursor (hourglass, gear, etc...)
+`WAIT`: wait cursor (hourglass, gear, etc...)

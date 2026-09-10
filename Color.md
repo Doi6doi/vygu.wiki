@@ -4,66 +4,66 @@ class Color
 
 Color constants
 
-`BLACK`
+`BLACK`: 
 
-`NAVY`
+`NAVY`: 
 
-`BLUE`
+`BLUE`: 
 
-`GREEN`
+`GREEN`: 
 
-`TEAL`
+`TEAL`: 
 
-`SKY`
+`SKY`: 
 
-`LIME`
+`LIME`: 
 
-`SPRING`
+`SPRING`: 
 
-`CYAN`
+`CYAN`: 
 
-`MAROON`
+`MAROON`: 
 
-`PURPLE`
+`PURPLE`: 
 
-`VIOLET`
+`VIOLET`: 
 
-`OLIVE`
+`OLIVE`: 
 
-`GRAY`
+`GRAY`: 
 
-`LAVENDER`
+`LAVENDER`: 
 
-`CHARTREUSE`
+`CHARTREUSE`: 
 
-`LIGHTGREEN`
+`LIGHTGREEN`: 
 
-`LIGHTCYAN`
+`LIGHTCYAN`: 
 
-`RED`
+`RED`: 
 
-`PINK`
+`PINK`: 
 
-`MAGENTA`
+`MAGENTA`: 
 
-`ORANGE`
+`ORANGE`: 
 
-`SALMON`
+`SALMON`: 
 
-`LIGHTPINK`
+`LIGHTPINK`: 
 
-`YELLOW`
+`YELLOW`: 
 
-`LIGHTYELOW`
+`LIGHTYELOW`: 
 
-`WHITE`
+`WHITE`: 
 
-`SILVER`
+`SILVER`: 
 
-`BROWN`
+`BROWN`: 
 
-`GOLD`
+`GOLD`: 
 
-`DARKGRAY`
+`DARKGRAY`: 
 
-`INDIGO`
+`INDIGO`: 

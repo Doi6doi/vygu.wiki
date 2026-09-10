@@ -4,29 +4,21 @@ class Group extends View
 
 A [View](View) which can contain other Views
 
-`GROUP`
-
-Kind constant
+`GROUP`: Kind constant
 
 *Handlers*
 
-`LAYOUT`
+`LAYOUT`: Layout handler when group size is changed
 
-Layout handler when group size is changed
-
-`public $items`
-
-Contained views
+`public $items`: Contained views
 
 ```
 function __construct($args=null)
 ```
 
-Create a new iew
+Creates a new Group
 
-`$args`
-
-Property values
+ - `$args`: Property values
 
 ```
 function count()
@@ -44,7 +36,7 @@ Add a [View](View) to the Group
 function drop( $at )
 ```
 
-Remove teh `$at`th View from the Group
+Remove the `$at`th View from the Group
 
 ```
 function clear()

@@ -4,9 +4,7 @@ class Memo extends View
 
 Multi line input memo [View](View)
 
-`MEMO`
-
-Kind constant
+`MEMO`: Kind constant
 
 ```
 function text($x=Tools::GET)
@@ -20,10 +18,6 @@ function insert( $at, $x )
 
 Inserts text at a point
 
-`$at`
+ - `$at`: Insertion at this point (false: start, true:finish, int:index)
 
-Insertion at this point (false: start, true:finish, int:index)
-
-`$x`
-
-The text to insert
+ - `$x`: The text to insert

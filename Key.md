@@ -6,110 +6,90 @@ A keyboard key
 
 *Events*
 
-`PRESS`
+`PRESS`: key is pressed
 
-key is pressed
-
-`RELEASE`
-
-key is released
+`RELEASE`: key is released
 
 *Modifiers*
 
-`MSHIFT`
+`MSHIFT`: Shift is held
 
-Shift is held
+`MCTRL`: Ctrl is held
 
-`MCTRL`
-
-Ctrl is held
-
-`MALT`
-
-Alt is held
+`MALT`: Alt is held
 
 *Special keys*
 
-`F1`
+`F1`: 
 
-`F2`
+`F2`: 
 
-`F3`
+`F3`: 
 
-`F4`
+`F4`: 
 
-`F5`
+`F5`: 
 
-`F6`
+`F6`: 
 
-`F7`
+`F7`: 
 
-`F8`
+`F8`: 
 
-`F9`
+`F9`: 
 
-`F10`
+`F10`: 
 
-`F11`
+`F11`: 
 
-`F12`
+`F12`: 
 
-`ALT`
+`ALT`: 
 
-`ALTGR`
+`ALTGR`: 
 
-`CAPS`
+`CAPS`: 
 
-`NUM`
+`NUM`: 
 
-`LCTRL`
+`LCTRL`: 
 
-`LSHIFT`
+`LSHIFT`: 
 
-`META`
+`META`: 
 
-`RCTRL`
+`RCTRL`: 
 
-`RSHIFT`
+`RSHIFT`: 
 
-`LEFT`
+`LEFT`: 
 
-`UP`
+`UP`: 
 
-`RIGHT`
+`RIGHT`: 
 
-`DOWN`
+`DOWN`: 
 
-`ESC`
+`ESC`: 
 
-`HOME`
+`HOME`: 
 
-`END`
+`END`: 
 
-`PGUP`
+`PGUP`: 
 
-`PGDN`
+`PGDN`: 
 
-`INS`
+`INS`: 
 
-`DEL`
+`DEL`: 
 
-`public $event`
+`public $event`: The key event (pressed, released)
 
-The key event (pressed, released)
+`public $unicode`: Unicode value od pressed key if exists
 
-`public $unicode`
+`public $special`: Special key value
 
-Unicode value od pressed key if exists
+`public $scan`: Hardware scan code
 
-`public $special`
-
-Special key value
-
-`public $scan`
-
-Hardware scan code
-
-`public $modif`
-
-Held modifiers (shift, ctrl, alt)
+`public $modif`: Held modifiers (shift, ctrl, alt)

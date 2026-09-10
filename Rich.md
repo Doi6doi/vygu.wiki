@@ -4,9 +4,7 @@ class Rich extends Memo
 
 Multi line [Memo](Memo) with formattable parts
 
-`RICH`
-
-Kind constant
+`RICH`: Kind constant
 
 ```
 function style($x=Tools::GET)

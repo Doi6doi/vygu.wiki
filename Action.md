@@ -7,12 +7,8 @@ and action constants
 
 *Actions*
 
-`FIRE`
-
-default action (like button press)
+`FIRE`: default action (like button press)
 
 *Properties*
 
-`NAME`
-
-name of the action
+`NAME`: name of the action
