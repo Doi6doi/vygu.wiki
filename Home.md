@@ -16,7 +16,7 @@ Examples are a fast way to learn. Here are some for vygu:
 
 ## Reference
 
-You can browse detailed class specifications in the [Reference](Reference.md)
+You can browse detailed class specifications in the [Reference](Reference)
 
 ## Supported platforms
 
