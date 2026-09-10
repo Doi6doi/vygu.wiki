@@ -27,7 +27,7 @@ You can browse detailed class specifications in the [Reference](Reference)
 
  * Linux - GTK4
  * Windows - WinApi
- * MacOS - planned
+
 
 
 
