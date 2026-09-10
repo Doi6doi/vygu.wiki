@@ -4,11 +4,11 @@ class Tools
 
 Useful static functions
 
-`GET`: Value used, when a property is not changed, just read.
+`GET` Value used, when a property is not changed, just read.
 
-`U16L`: UTF16LE encoding
+`U16L` UTF16LE encoding
 
-`UTF`: UTF-8 encoding
+`UTF` UTF-8 encoding
 
 ```
 function g($arr,$fld)
@@ -46,11 +46,11 @@ function bits($x,$at,$n)
 
 Some bits of an integer
 
- - `$x`: The integer
+ - `$x` The integer
 
- - `$at`: First returned bit index
+ - `$at` First returned bit index
 
- - `$n`: Number of returned bits
+ - `$n` Number of returned bits
 
 The queried bits as integer
 
@@ -60,13 +60,13 @@ function withBits($x,$at,$n,$v)
 
 An integer with some bits changed
 
- - `$x`: The input integer
+ - `$x` The input integer
 
- - `$at`: First changed bit index
+ - `$at` First changed bit index
 
- - `$n`: Number of changed bits
+ - `$n` Number of changed bits
 
- - `$v`: Changed bit values
+ - `$v` Changed bit values
 
 A new integer with bits changed
 

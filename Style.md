@@ -6,15 +6,15 @@ Text style
 
 *Properties*
 
-`BACK`: Background color
+`BACK` Background color
 
-`BOLD`: Bold text
+`BOLD` Bold text
 
-`FORE`: Foreground color
+`FORE` Foreground color
 
-`ITALIC`: Italic text
+`ITALIC` Italic text
 
-`THROUGH`: Strike-through text
+`THROUGH` Strike-through text
 
 ```
 function __construct($args=[])
@@ -22,4 +22,4 @@ function __construct($args=[])
 
 Create a new Style
 
- - `$args`: Property values
+ - `$args` Property values

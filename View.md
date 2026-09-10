@@ -6,21 +6,21 @@ A widget, that can appear in the GUI
 
 *Properties*
 
-`ALIGN`: Alignment ([Layout](Layout):: `LEFT`, `RIGHT` or `CENTERX`)
+`ALIGN` Alignment ([Layout](Layout):: `LEFT`, `RIGHT` or `CENTERX`)
 
-`CURSOR`: Cursor ([Cursor](Cursor):: `DEFAULT`, `WAIT`)
+`CURSOR` Cursor ([Cursor](Cursor):: `DEFAULT`, `WAIT`)
 
-`STYLE`: [Style](Style) describing colors and font properties
+`STYLE` [Style](Style) describing colors and font properties
 
-`TEXT`: Text of a View (string)
+`TEXT` Text of a View (string)
 
-`VISIBLE`: Is View visible (bool)
+`VISIBLE` Is View visible (bool)
 
 *Handlers*
 
-`KEY`: Key press/release handler (`h(Key $k)`)
+`KEY` Key press/release handler (`h(Key $k)`)
 
-`public $parent`: Parent [Group](Group)
+`public $parent` Parent [Group](Group)
 
 ```
 function __construct($args=null)
@@ -28,7 +28,7 @@ function __construct($args=null)
 
 Creates a new View.
 
- - `$args`: Property values
+ - `$args` Property values
 
 ```
 function kind()
@@ -48,9 +48,9 @@ function handler($e,$x=null)
 
 Sets an event handler
 
- - `$e`: Event kind (`KEY`, etc...)
+ - `$e` Event kind (`KEY`, etc...)
 
- - `$x`: Callback (callable)
+ - `$x` Callback (callable)
 
 `$this`
 
@@ -60,9 +60,9 @@ function handle($e,array $args=[])
 
 Simulate an event
 
- - `$e`: Event kind (`KEY`, etc...)
+ - `$e` Event kind (`KEY`, etc...)
 
- - `$args`: Event arguments
+ - `$args` Event arguments
 
 Return value of handler or null
 
@@ -96,9 +96,9 @@ function coord( $c, $x=Tools::GET )
 
 Gets or sets a coordinate
 
- - `$c`: The [Layout](Layout) coordinate
+ - `$c` The [Layout](Layout) coordinate
 
- - `$x`: The new value, or `Tools::GET` for query
+ - `$x` The new value, or `Tools::GET` for query
 
 The current value if queried
 
@@ -108,9 +108,9 @@ function coords( array $cs, $xs=Tools::GET)
 
 Gets or sets more coordinates
 
- - `$cs`: The [Layout](Layout) coordinates
+ - `$cs` The [Layout](Layout) coordinates
 
- - `$xs`: The values, or `Tools::GET` for query
+ - `$xs` The values, or `Tools::GET` for query
 
 An array containing the values
 
@@ -120,9 +120,9 @@ function prop($p,$x = Tools::GET )
 
 Gets or sets a property
 
- - `$p`: The property name
+ - `$p` The property name
 
- - `$x`: The new value, or `Tools::GET` for query
+ - `$x` The new value, or `Tools::GET` for query
 
 The current value if queried
 

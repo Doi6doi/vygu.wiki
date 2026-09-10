@@ -4,7 +4,7 @@ class WinApi extends Vygu
 
 Windows API engine
 
-`WINAPI`: Kind constant
+`WINAPI` Kind constant
 
 ```
 function ptri( $p )

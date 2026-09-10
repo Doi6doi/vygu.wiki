@@ -9,47 +9,47 @@ are relative to the parent's client area
 
 *Coordinates*
 
-`ASCENT`: Distance between baseline and top
+`ASCENT` Distance between baseline and top
 
-`BOTTOM`: Bottom side Y coordinate (excluded)
+`BOTTOM` Bottom side Y coordinate (excluded)
 
-`CENTERX`: Center X coordinate
+`CENTERX` Center X coordinate
 
-`CENTERY`: Center Y coordinate
+`CENTERY` Center Y coordinate
 
-`CONTWIDTH`: Width of a [Groups](Groups)'s client area
+`CONTWIDTH` Width of a [Groups](Groups)'s client area
 
-`CONTHEIGHT`: Height of a [Groups](Groups)'s client area
+`CONTHEIGHT` Height of a [Groups](Groups)'s client area
 
-`DEFWIDTH`: Default (preferred) width
+`DEFWIDTH` Default (preferred) width
 
-`DEFHEIGHT`: Default (preferred) height
+`DEFHEIGHT` Default (preferred) height
 
-`DESCENT`: Distance between baseline and bottom
+`DESCENT` Distance between baseline and bottom
 
-`HEIGHT`: Height of View
+`HEIGHT` Height of View
 
-`LEFT`: Left side X coordinate
+`LEFT` Left side X coordinate
 
-`MINWIDTH`: Minimal possible width
+`MINWIDTH` Minimal possible width
 
-`MINHEIGHT`: Minimal possible height
+`MINHEIGHT` Minimal possible height
 
-`RIGHT`: Right side X coordinate (excluded)
+`RIGHT` Right side X coordinate (excluded)
 
-`TOP`: Top side Y coordinate
+`TOP` Top side Y coordinate
 
-`WIDTH`: Width os
+`WIDTH` Width os
 
 *Layout function arguments*
 
-`COLS`: Number of columns in `grid` layout
+`COLS` Number of columns in `grid` layout
 
-`DIR`: Direction of filling in `fill` layout
+`DIR` Direction of filling in `fill` layout
 
-`GAP`: Space between parts and edge
+`GAP` Space between parts and edge
 
-`ROWS`: Number of rows in `grid` layout
+`ROWS` Number of rows in `grid` layout
 
 ```
 function def( Group $g )
@@ -70,9 +70,9 @@ function fill( Group $g, array $args = [] )
 Puts 0th View in `DIR` direction, using all possible space
 And the remaining ones to the other side
 
- - ``DIR``: The direction to fill
+ - ``DIR`` The direction to fill
 
- - ``GAP``: Space between items
+ - ``GAP`` Space between items
 
 ```
 function grid( Group $g, array $args = [] )
@@ -80,8 +80,8 @@ function grid( Group $g, array $args = [] )
 
 Grid placement with same sized cells
 
- - ``ROWS``: Number of rows
+ - ``ROWS`` Number of rows
 
- - ``COLS``: Number of columns
+ - ``COLS`` Number of columns
 
- - ``GAP``: Space between items
+ - ``GAP`` Space between items

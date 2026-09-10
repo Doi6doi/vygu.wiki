@@ -4,13 +4,13 @@ class Group extends View
 
 A [View](View) which can contain other Views
 
-`GROUP`: Kind constant
+`GROUP` Kind constant
 
 *Handlers*
 
-`LAYOUT`: Layout handler when group size is changed
+`LAYOUT` Layout handler when group size is changed
 
-`public $items`: Contained views
+`public $items` Contained views
 
 ```
 function __construct($args=null)
@@ -18,7 +18,7 @@ function __construct($args=null)
 
 Creates a new Group
 
- - `$args`: Property values
+ - `$args` Property values
 
 ```
 function count()

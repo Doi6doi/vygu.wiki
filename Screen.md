@@ -12,4 +12,4 @@ function ins()
 
 Singleton instance
 
-`$c`: Get a screen coordinate
+`$c` Get a screen coordinate
