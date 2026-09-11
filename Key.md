@@ -84,6 +84,14 @@ A keyboard key
 
 `DEL` 
 
+`KPENTER` 
+
+```
+function parse( $x )
+```
+
+Parse key from string
+
 `public $event` The key event (pressed, released)
 
 `public $unicode` Unicode value od pressed key if exists

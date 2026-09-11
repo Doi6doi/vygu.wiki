@@ -1,14 +1,12 @@
 ```
-class Action
+class Action extends Elem
 ```
 
 Window level action
 and action constants
 
-*Actions*
-
-`FIRE` default action (like button press)
+`ACTION` Kind constant
 
 *Properties*
 
-`NAME` name of the action
+`SHORTCUT` Keyboard shortcut ([Key](Key))

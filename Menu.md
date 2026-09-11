@@ -1,5 +1,5 @@
 ```
-class Menu
+class Menu extends Elem
 ```
 
 A menu bar, popup menu, or submenu
@@ -7,12 +7,10 @@ A menu bar, popup menu, or submenu
 `public $items` Menu items
 
 ```
-function __construct( $args=[] )
+function name( $x = Tools::GET )
 ```
 
-Create new menu
-
- - `$args` property values (default: [Action](Action)::NAME)
+`NAME` property
 
 ```
 function add( $i )

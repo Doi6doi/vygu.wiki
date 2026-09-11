@@ -1,5 +1,5 @@
 ```
-class View
+class View extends Elem
 ```
 
 A widget, that can appear in the GUI
@@ -23,48 +23,10 @@ A widget, that can appear in the GUI
 `public $parent` Parent [Group](Group)
 
 ```
-function __construct($args=null)
-```
-
-Creates a new View.
-
- - `$args` Property values
-
-```
-function kind()
-```
-
-Returns the kind constant (different for each View)
-
-```
 function invalidate()
 ```
 
 Signals the engine to redraw the View
-
-```
-function handler($e,$x=null)
-```
-
-Sets an event handler
-
- - `$e` Event kind (`KEY`, etc...)
-
- - `$x` Callback (callable)
-
- - `return` `$this`
-
-```
-function handle($e,array $args=[])
-```
-
-Simulate an event
-
- - `$e` Event kind (`KEY`, etc...)
-
- - `$args` Event arguments
-
- - `return` Return value of handler or null
 
 ```
 function parent( $x = Tools::GET )
@@ -115,38 +77,7 @@ Gets or sets more coordinates
  - `return` An array containing the values
 
 ```
-function prop($p,$x = Tools::GET )
-```
-
-Gets or sets a property
-
- - `$p` The property name
-
- - `$x` The new value, or `Tools::GET` for query
-
- - `return` The current value if queried
-
-```
-function isProp($p)
-```
-
-Does `$p` property exists for this View
-
-```
 function isCoord($c)
 ```
 
 Does `$c` coordinate exist for this View
-
-```
-function isHandler($h)
-```
-
-Does `$h` handler exist for this View
-
-```
-function defArg()
-```
-
-The default argument set
-if `$args` in `__create()` is not an array

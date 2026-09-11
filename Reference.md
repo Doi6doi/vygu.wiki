@@ -5,6 +5,7 @@
 ### Fundamental classes
 
  * [Vygu](Vygu): The basic class to start and run a vygu application.
+ * [Elem](Elem): Base class for items having properties and handlers.
  * [View](View): Base class for all views (widgets).
  * [Group](Group): Base class for all views that can contain other views.
  * [Action](Action): An action which can be added to a menu. Also contains action event names.

@@ -89,6 +89,18 @@ function utf($uni)
 An utf-8 character from Unicode value
 
 ```
+function ulen($s)
+```
+
+Char length of an utf8 string
+
+```
+function ulower($s)
+```
+
+Lowercase utf8 string
+
+```
 function notImpl( $obj, $meth )
 ```
 
